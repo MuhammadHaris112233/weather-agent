@@ -238,5 +238,10 @@
     "status": "sent",
     "subject": "Your Belfast weather briefing for Friday, November 27",
     "timestamp": "2026-11-27T16:44:27.560060+00:00"
+  },
+  "Belfast:2026-11-28": {
+    "status": "sent",
+    "subject": "Your Belfast Weather Briefing for November 28",
+    "timestamp": "2026-11-28T15:37:04.428754+00:00"
   }
 }
