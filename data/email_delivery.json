@@ -258,5 +258,10 @@
     "status": "sent",
     "subject": "Belfast Weather Briefing: 3 December 2026",
     "timestamp": "2026-12-03T07:34:48.109270+00:00"
+  },
+  "Belfast:2026-12-04": {
+    "status": "sent",
+    "subject": "Your Belfast Weather Briefing for Friday, December 4th",
+    "timestamp": "2026-12-04T14:58:12.301308+00:00"
   }
 }
