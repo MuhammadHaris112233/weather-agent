@@ -288,5 +288,10 @@
     "status": "sent",
     "subject": "Your Belfast Weather Briefing for December 9th",
     "timestamp": "2026-12-09T21:11:33.948592+00:00"
+  },
+  "Belfast:2026-12-10": {
+    "status": "sent",
+    "subject": "Belfast Weather Briefing: Thursday, December 10",
+    "timestamp": "2026-12-10T22:54:50.813459+00:00"
   }
 }
