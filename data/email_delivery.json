@@ -328,5 +328,10 @@
     "status": "sent",
     "subject": "Your Belfast Morning Weather Briefing for December 19",
     "timestamp": "2026-12-19T12:20:07.876770+00:00"
+  },
+  "Belfast:2026-12-20": {
+    "status": "sent",
+    "subject": "Your Belfast Morning Weather Briefing",
+    "timestamp": "2026-12-20T12:27:41.982118+00:00"
   }
 }
