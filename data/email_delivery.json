@@ -393,5 +393,10 @@
     "status": "sent",
     "subject": "Your Belfast Weather Briefing for Friday, January 1st",
     "timestamp": "2027-01-01T15:02:31.296707+00:00"
+  },
+  "Belfast:2027-01-02": {
+    "status": "sent",
+    "subject": "Morning weather briefing for Saturday, January 2nd",
+    "timestamp": "2027-01-02T13:49:56.199771+00:00"
   }
 }
